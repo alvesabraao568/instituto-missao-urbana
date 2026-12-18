@@ -307,7 +307,7 @@
 </head>
 <body>
 
-<div class="preview-bar">Prévia do clone <span>— é assim que o site vai ficar. Botões de doação e apadrinhamento são só visuais por enquanto.</span></div>
+
 
 <div class="topbar">
   <div class="wrap">
@@ -480,7 +480,7 @@
         <button class="btn btn-orange" id="donatePix">Faça sua doação em Pix · R$ 50</button>
         <button class="btn btn-navy" data-visual="Doação via PayPal">Doar via PayPal</button>
       </div>
-      <p class="donate-note">Na prévia, os botões de doação são apenas visuais — nenhum pagamento é feito por aqui.</p>
+      <p class="donate-note">Doação online em preparação. Para ajudar agora, fale com o Instituto no WhatsApp.</p>
     </div>
   </section>
 
@@ -675,8 +675,8 @@
 <div class="overlay" id="visualModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
   <div class="modal">
     <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#f26430" stroke-width="2"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3.4 1-4.5 2.5C10.9 4 9.3 3 7.5 3A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7 7-7Z"/></svg></div>
-    <h3 id="modalTitle">Botão só visual na prévia</h3>
-    <p id="modalText">Este botão ainda não faz pagamento. Quando o site subir de verdade, ele vai levar para a doação/apadrinhamento.</p>
+    <h3 id="modalTitle">Doação online em preparação</h3>
+    <p id="modalText">A doação online ainda está sendo preparada. Para ajudar agora, fale com o Instituto no WhatsApp.</p>
     <div class="row">
       <a class="btn btn-whats" href="https://wa.me/5511976374756?text=Ol%C3%A1!%20Quero%20ajudar%20o%20Instituto%20Miss%C3%A3o%20Urbana." target="_blank" rel="noopener">Falar no WhatsApp</a>
       <button class="btn btn-navy" id="modalClose">Entendi</button>
@@ -711,8 +711,8 @@
   var modalTitle = document.getElementById("modalTitle");
   var modalText = document.getElementById("modalText");
   function openModal(title){
-    modalTitle.textContent = title + " — só visual na prévia";
-    modalText.textContent = "Este botão ainda não faz pagamento nem cadastro. Quando o site subir de verdade, ele vai funcionar de verdade. Por enquanto, quem quiser ajudar pode chamar o Instituto no WhatsApp.";
+    modalTitle.textContent = title + " — em preparação";
+    modalText.textContent = "A doação online ainda está sendo preparada. Para ajudar agora, fale com o Instituto no WhatsApp.";
     modal.classList.add("open");
     document.getElementById("modalClose").focus();
   }
